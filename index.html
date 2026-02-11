@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Evento como Activo — Convierte tus eventos en marca y resultados</title>
+    <meta
+      name="description"
+      content="Convierte tus eventos en un activo de marca medible. Estructura, narrativa y reporte post-evento para justificar inversión y aprender en cada edición."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      html { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif; }
+      /* Fondo con gradientes suaves */
+      .soft-grid {
+        background-image:
+          radial-gradient(circle at 20% 10%, rgba(99,102,241,0.20), transparent 35%),
+          radial-gradient(circle at 80% 0%, rgba(34,197,94,0.18), transparent 35%),
+          radial-gradient(circle at 50% 90%, rgba(236,72,153,0.16), transparent 40%),
+          linear-gradient(to bottom, rgba(255,255,255,0.85), rgba(255,255,255,1));
+      }
+      /* Overlay para hero por si se usa imagen de fondo */
+      .hero-overlay {
+        background: linear-gradient(135deg, rgba(2,6,23,0.65), rgba(2,6,23,0.35));
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-slate-900">
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+        <a href="#top" class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white font-bold">EA</span>
+          <span class="font-semibold tracking-tight">Evento como Activo</span>
+        </a>
+
+        <nav class="hidden items-center gap-6 text-sm text-slate-600 md:flex">
+          <a href="#como-funciona" class="hover:text-slate-900">Cómo funciona</a>
+          <a href="#para-quien" class="hover:text-slate-900">Para quién</a>
+          <a href="#beneficios" class="hover:text-slate-900">Beneficios</a>
+          <a href="#faq" class="hover:text-slate-900">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a
+            href="#contacto"
+            class="hidden rounded-xl border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 md:inline-flex"
+          >
+            Contacto
+          </a>
+          <a
+            href="#contacto"
+            class="inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-slate-800"
+          >
+            Quiero validar la idea
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main id="top" class="soft-grid">
+      <section class="relative overflow-hidden">
+        <!-- Fondo decorativo -->
+        <div class="pointer-events-none absolute inset-0">
+          <div class="absolute -top-20 -left-24 h-72 w-72 rounded-full bg-indigo-500/20 blur-3xl"></div>
+          <div class="absolute -bottom-24 -right-24 h-80 w-80 rounded-full bg-emerald-500/20 blur-3xl"></div>
+        </div>
+
+        <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:py-20">
+          <!-- Texto -->
+          <div class="relative">
+            <div class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-medium text-slate-700">
+              <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+              Framework + plantilla + reporte post-evento
+            </div>
+
+            <h1 class="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
+              Convierte tu evento en un <span class="text-indigo-600">activo de marca</span>,
+              no en un gasto puntual.
+            </h1>
+
+            <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-700 sm:text-lg">
+              Un sistema simple para definir el objetivo, alinear la experiencia con tu posicionamiento y
+              generar un informe post-evento que puedas enseñar a tu equipo, socios o dirección.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#contacto"
+                class="inline-flex items-center justify-center rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+              >
+                Reservar demo / charla rápida
+              </a>
+              <a
+                href="#como-funciona"
+                class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white/70 px-5 py-3 text-sm font-semibold text-slate-800 hover:bg-white"
+              >
+                Ver cómo funciona
+              </a>
+            </div>
+
+            <!-- Mini métricas -->
+            <div class="mt-10 grid grid-cols-3 gap-4 text-center sm:text-left">
+              <div class="rounded-2xl border border-slate-200 bg-white/60 p-4">
+                <div class="text-2xl font-extrabold text-slate-900">4</div>
+                <div class="mt-1 text-xs font-medium text-slate-600">Fases claras</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white/60 p-4">
+                <div class="text-2xl font-extrabold text-slate-900">10</div>
+                <div class="mt-1 text-xs font-medium text-slate-600">Preguntas clave</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-white/60 p-4">
+                <div class="text-2xl font-extrabold text-slate-900">1</div>
+                <div class="mt-1 text-xs font-medium text-slate-600">Reporte final</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visual (tarjeta + imágenes) -->
+          <div class="relative">
+            <div class="rounded-3xl border border-slate-200 bg-white/70 p-4 shadow-sm backdrop-blur">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50">
+                  <div class="aspect-[4/3] w-full bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center p-6">
+                    <div class="text-center">
+                      <p class="text-sm font-semibold text-slate-800">Imagen Hero 1</p>
+                      <p class="mt-1 text-xs text-slate-600">Añade enlace directo .jpg/.png</p>
+                    </div>
+                  </div>
+                  <div class="p-3">
+                    <a class="text-xs text-indigo-600 hover:underline break-all" target="_blank" rel="noreferrer"
+                      href="https://www.freepik.es/foto-gratis/grupo-personas-negocios-que-tienen-reunion_2767792.htm#fromView=search&page=1&position=3&uuid=9df62028-d11c-4e41-ab70-10138e436554&query=event+planing">
+                      Fuente: Freepik (reunión)
+                    </a>
+                  </div>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-50">
+                  <div class="aspect-[4/3] w-full bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center p-6">
+                    <div class="text-center">
+                      <p class="text-sm font-semibold text-slate-800">Imagen Hero 2</p>
+                      <p class="mt-1 text-xs text-slate-600">Añade enlace directo .jpg/.png</p>
+                    </div>
+                  </div>
+                  <div class="p-3">
+                    <a class="text-xs text-indigo-600 hover:underline break-all" target="_blank" rel="noreferrer"
+                      href="https://www.freepik.es/foto-gratis/sobre-calendario-ordenador-portatil-flores-telefono-inteligente-carrete-cuaderno-tijera-espiral-mesa-madera_3442703.htm#fromView=search&page=1&position=1&uuid=9df62028-d11c-4e41-ab70-10138e436554&query=event+planing">
+                      Fuente: Freepik (planning desk)
+                    </a>
+                  </div>
+                </div>
+
+                <div class="sm:col-span-2 rounded-2xl overflow-hidden border border-slate-200 bg-slate-50">
+                  <div class="aspect-[16/9] w-full bg-gradient-to-br from-slate-100 to-slate-200 flex items-center justify-center p-6">
+                    <div class="text-center max-w-sm">
+                      <p class="text-sm font-semibold text-slate-800">Imagen Hero 3</p>
+                      <p class="mt-1 text-xs text-slate-600">
+                        Si me pasas el enlace directo a la imagen, la incrusto aquí como fondo real.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="p-3">
+                    <a class="text-xs text-indigo-600 hover:underline break-all" target="_blank" rel="noreferrer"
+                      href="https://www.freepik.es/foto-gratis/planificador-bodas-femenino-trabajando-cliente_38049220.htm#fromView=search&page=1&position=26&uuid=9df62028-d11c-4e41-ab70-10138e436554&query=event+planing">
+                      Fuente: Freepik (wedding planner)
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Mini mock de reporte -->
+              <div class="mt-4 rounded-2xl border border-slate-200 bg-white p-4">
+                <div class="flex items-center justify-between">
+                  <p class="text-sm font-semibold text-slate-900">Post-Event Impact Report</p>
+                  <span class="rounded-full bg-emerald-50 px-2 py-1 text-xs font-semibold text-emerald-700">Draft</span>
+                </div>
+                <div class="mt-3 grid grid-cols-3 gap-3">
+                  <div class="rounded-xl bg-slate-50 p-3">
+                    <p class="text-xs text-slate-600">Asistentes</p>
+                    <p class="mt-1 text-lg font-bold text-slate-900">86</p>
+                  </div>
+                  <div class="rounded-xl bg-slate-50 p-3">
+                    <p class="text-xs text-slate-600">Leads</p>
+                    <p class="mt-1 text-lg font-bold text-slate-900">19</p>
+                  </div>
+                  <div class="rounded-xl bg-slate-50 p-3">
+                    <p class="text-xs text-slate-600">NPS</p>
+                    <p class="mt-1 text-lg font-bold text-slate-900">+42</p>
+                  </div>
+                </div>
+                <p class="mt-3 text-xs text-slate-600">
+                  *Ejemplo ilustrativo. El MVP genera un reporte sencillo para justificar inversión y aprender para la siguiente edición.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PROBLEMA -->
+      <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div class="grid gap-8 lg:grid-cols-3">
+          <div class="lg:col-span-1">
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">El problema real</h2>
+            <p class="mt-3 text-slate-700">
+              Mucha gente organiza eventos “bonitos” que no están conectados con la marca ni con objetivos medibles.
+              Resultado: estrés, gasto y la sensación de “¿sirvió para algo?”.
+            </p>
+          </div>
+          <div class="lg:col-span-2 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5">
+              <p class="text-sm font-semibold">🎯 Falta de objetivo</p>
+              <p class="mt-2 text-sm text-slate-700">Se decide el formato antes que el propósito: luego cuesta justificarlo.</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-5">
+              <p class="text-sm font-semibold">📉 Cero medición</p>
+              <p class="mt-2 text-sm text-slate-700">Sin KPIs simples, el evento se queda en “sensaciones”.</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-5">
+              <p class="text-sm font-semibold">🧩 Desalineación</p>
+              <p class="mt-2 text-sm text-slate-700">La experiencia no refleja el posicionamiento de marca.</p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-5">
+              <p class="text-sm font-semibold">⏳ Mucha carga</p>
+              <p class="mt-2 text-sm text-slate-700">Coordinar todo sin un sistema crea caos y decisiones tardías.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: CÓMO FUNCIONA -->
+      <section id="como-funciona" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-tight">Cómo funciona (MVP)</h2>
+            <p class="mt-3 max-w-2xl text-slate-700">
+              Un flujo simple en 4 fases para convertir el evento en un activo repetible: claridad → diseño → activación → reporte.
+            </p>
+          </div>
+          <a href="#contacto" class="hidden rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold hover:bg-slate-50 md:inline-flex">
+            Pedir plantilla
+          </a>
+        </div>
+
+        <div class="mt-10 grid gap-4 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700 font-bold">1</span>
+              <p class="font-semibold">Claridad</p>
+            </div>
+            <p class="mt-3 text-sm text-slate-700">
+              10 preguntas para definir objetivo, audiencia, mensaje y 3 KPIs simples.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700 font-bold">2</span>
+              <p class="font-semibold">Diseño</p>
+            </div>
+            <p class="mt-3 text-sm text-slate-700">
+              Plantilla de experiencia alineada a marca: tema, tono, activaciones y CTA.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700 font-bold">3</span>
+              <p class="font-semibold">Activación</p>
+            </div>
+            <p class="mt-3 text-sm text-slate-700">
+              Checklist durante el evento: leads, micro-encuesta, contenido, hitos clave.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-white p-6">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-50 text-indigo-700 font-bold">4</span>
+              <p class="font-semibold">Reporte</p>
+            </div>
+            <p class="mt-3 text-sm text-slate-700">
+              Informe post-evento listo para compartir con resultados + aprendizajes y próximos pasos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: PARA QUIÉN -->
+      <section id="para-quien" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="rounded-3xl border border-slate-200 bg-white p-8">
+          <h2 class="text-3xl font-extrabold tracking-tight">¿Para quién es?</h2>
+          <p class="mt-3 max-w-3xl text-slate-700">
+            Para quienes necesitan convertir eventos (corporativos o de marca personal) en una herramienta de posicionamiento, comunidad y resultados medibles.
+          </p>
+
+          <div class="mt-8 grid gap-4 lg:grid-cols-3">
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <p class="font-semibold">Emprendedores que ya venden</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Quieren escalar y profesionalizar su marca sin perder tiempo en eventos “sin retorno”.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <p class="font-semibold">Marketing managers / directivos</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Necesitan justificar presupuesto con un reporte claro y evitar riesgos reputacionales.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <p class="font-semibold">Marca personal / talleres / launches</p>
+              <p class="mt-2 text-sm text-slate-700">
+                Quieren visibilidad y comunidad con una narrativa consistente antes y después del evento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: BENEFICIOS -->
+      <section id="beneficios" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="grid gap-8 lg:grid-cols-2">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-tight">Lo que te llevas</h2>
+            <p class="mt-3 text-slate-700">
+              Menos caos, más claridad. Y sobre todo: un evento que deja huella en tu marca y en tus números.
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex gap-3">
+                <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">✓</span>
+                Objetivo y mensaje central claros (sin improvisación)
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">✓</span>
+                3 KPIs simples para medir impacto real
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">✓</span>
+                Checklist de activación para no olvidar lo importante (leads, feedback, contenido)
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">✓</span>
+                Reporte post-evento listo para presentar
+              </li>
+              <li class="flex gap-3">
+                <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">✓</span>
+                Aprendizaje acumulativo para mejorar edición tras edición
+              </li>
+            </ul>
+          </div>
+
+          <div class="rounded-3xl border border-slate-200 bg-white p-8">
+            <h3 class="text-xl font-bold tracking-tight">Validación rápida</h3>
+            <p class="mt-2 text-sm text-slate-700">
+              Estamos construyendo el MVP. Si encajas en el perfil, te damos acceso temprano a la plantilla + reporte.
+            </p>
+
+            <div class="mt-6 grid gap-3 sm:grid-cols-2">
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                <p class="text-xs font-semibold text-slate-600">Tiempo de implementación</p>
+                <p class="mt-1 text-lg font-bold">1–2 horas</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                <p class="text-xs font-semibold text-slate-600">Complejidad</p>
+                <p class="mt-1 text-lg font-bold">Baja</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                <p class="text-xs font-semibold text-slate-600">Entregable</p>
+                <p class="mt-1 text-lg font-bold">Reporte final</p>
+              </div>
+              <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+                <p class="text-xs font-semibold text-slate-600">Ideal para</p>
+                <p class="mt-1 text-lg font-bold">Pymes & founders</p>
+              </div>
+            </div>
+
+            <a
+              href="#contacto"
+              class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-slate-900 px-5 py-3 text-sm font-semibold text-white hover:bg-slate-800"
+            >
+              Quiero acceso temprano
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="rounded-3xl border border-slate-200 bg-white p-8">
+          <h2 class="text-3xl font-extrabold tracking-tight">FAQ</h2>
+          <div class="mt-8 grid gap-4 lg:grid-cols-2">
+            <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+                ¿Esto sustituye a una agencia de eventos?
+                <span class="ml-4 text-slate-500 group-open:rotate-45 transition">＋</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-700">
+                No. Esto es el sistema estratégico para asegurar que el evento esté alineado a marca y que puedas medir impacto.
+                Puedes usarlo con agencia o sin ella.
+              </p>
+            </details>
+
+            <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+                ¿Qué tipo de eventos encajan?
+                <span class="ml-4 text-slate-500 group-open:rotate-45 transition">＋</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-700">
+                Eventos corporativos, workshops, lanzamientos, networking, formaciones presenciales, pop-ups y encuentros de comunidad.
+              </p>
+            </details>
+
+            <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+                ¿Cómo se mide el impacto si mi evento no vende en el momento?
+                <span class="ml-4 text-slate-500 group-open:rotate-45 transition">＋</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-700">
+                Con KPIs realistas: leads cualificados, intención, NPS/feedback, engagement, reuniones posteriores, menciones y contenido reutilizable.
+              </p>
+            </details>
+
+            <details class="group rounded-2xl border border-slate-200 bg-slate-50 p-5">
+              <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">
+                ¿Necesito herramientas complejas?
+                <span class="ml-4 text-slate-500 group-open:rotate-45 transition">＋</span>
+              </summary>
+              <p class="mt-3 text-sm text-slate-700">
+                No. El MVP se puede usar con plantilla + formulario + un reporte simple. Si luego escalas, se integra con herramientas de eventos.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto" class="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
+        <div class="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
+          <div class="grid gap-10 lg:grid-cols-2">
+            <div>
+              <h2 class="text-3xl font-extrabold tracking-tight">Hablemos</h2>
+              <p class="mt-3 text-slate-700">
+                Si organizas eventos y quieres que dejen huella en tu marca y en tus resultados, rellena el formulario.
+                Te responderé desde <a class="font-semibold text-indigo-600 hover:underline" href="mailto:nerea.yurrebaso1@gmail.com">nerea.yurrebaso1@gmail.com</a>.
+              </p>
+
+              <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                <p class="text-sm font-semibold">Qué recibirás</p>
+                <ul class="mt-3 space-y-2 text-sm text-slate-700">
+                  <li class="flex gap-3">
+                    <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-indigo-50 text-indigo-700">1</span>
+                    Plantilla del framework (pre / durante / post)
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-indigo-50 text-indigo-700">2</span>
+                    Ejemplo de reporte post-evento
+                  </li>
+                  <li class="flex gap-3">
+                    <span class="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-indigo-50 text-indigo-700">3</span>
+                    Propuesta de validación del MVP (15 min)
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- FORMULARIO -->
+            <form
+              class="rounded-2xl border border-slate-200 bg-white p-6"
+              method="POST"
+              action="REEMPLAZA_AQUI_TU_ENDPOINT"
+            >
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="text-sm font-semibold text-slate-800" for="name">Nombre</label>
+                  <input
+                    class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200"
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Tu nombre"
+                    required
+                  />
+                </div>
+
+                <div>
+                  <label class="text-sm font-semibold text-slate-800" for="email">Email</label>
+                  <input
+                    class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200"
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="tu@email.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <label class="text-sm font-semibold text-slate-800" for="role">Tu perfil</label>
+                <select
+                  class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200"
+                  id="role"
+                  name="role"
+                  required
+                >
+                  <option value="" selected disabled>Selecciona una opción</option>
+                  <option>Emprendedor/a (ya vendo)</option>
+                  <option>Marca personal / creador/a</option>
+                  <option>Marketing manager / dirección</option>
+                  <option>Agencia / proveedor de eventos</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+
+              <div class="mt-4">
+                <label class="text-sm font-semibold text-slate-800" for="event_type">Tipo de evento</label>
+                <select
+                  class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200"
+                  id="event_type"
+                  name="event_type"
+                  required
+                >
+                  <option value="" selected disabled>Selecciona el tipo</option>
+                  <option>Evento corporativo</option>
+                  <option>Workshop / formación</option>
+                  <option>Networking / comunidad</option>
+                  <option>Lanzamiento de producto</option>
+                  <option>Pop-up</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+
+              <div class="mt-4">
+                <label class="text-sm font-semibold text-slate-800" for="budget">Presupuesto aproximado</label>
+                <select
+                  class="mt-2 w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200"
+                  id="budget"
+                  name="budget"
+                >
+                  <option value="" selected>Prefiero no decirlo</option>
+                  <option>&lt; 500€</option>
+                  <option>500€ – 2.000€</option>
+                  <option>2.000€ – 10.000€</option>
+                  <option>10.000€ – 50.000€</option>
+                  <option>&gt; 50.000€</option>
+                </select>
+              </div>
+
+              <div class="mt-4">
+                <label class="text-sm font-semibold text-slate-800" for="message">¿Qué te gustaría conseguir con tu próximo evento?</label>
+                <textarea
+                  class="mt-2 min-h-[120px] w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200"
+                  id="message"
+                  name="message"
+                  placeholder="Ej: quiero posicionarme como referente, generar leads, crear comunidad, justificar presupuesto..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="mt-5 flex items-start gap-3">
+                <input
+                  id="consent"
+                  name="consent"
+                  type="checkbox"
+                  required
+                  class="mt-1 h-4 w-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-200"
+                />
+                <label for="consent" class="text-xs text-slate-600">
+                  Acepto que me contacten por email sobre este MVP. No se compartirá tu información con terceros.
+                </label>
+              </div>
+
+              <button
+                type="submit"
+                class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500"
+              >
+                Enviar y solicitar acceso
+              </button>
+
+              <p class="mt-3 text-center text-xs text-slate-500">
+                O escríbeme directamente: <a class="font-semibold text-indigo-600 hover:underline" href="mailto:nerea.yurrebaso1@gmail.com">nerea.yurrebaso1@gmail.com</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="border-t border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-10 text-sm text-slate-600 sm:px-6">
+          <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <p class="font-medium text-slate-800">Evento como Activo</p>
+            <p>Contacto: <a class="text-indigo-600 hover:underline" href="mailto:nerea.yurrebaso1@gmail.com">nerea.yurrebaso1@gmail.com</a></p>
+          </div>
+          <p class="mt-4 text-xs text-slate-500">
+            © <span id="year"></span> — MVP de validación. Hecho con TailwindCSS (CDN).
+          </p>
+        </div>
+      </footer>
+    </main>
+
+    <script>
+      // Año automático en footer
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
